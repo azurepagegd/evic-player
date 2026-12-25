@@ -1,0 +1,13 @@
+{
+ "version": "1.6.2",
+ "notes": [
+  "Files with only sound can no longer be turned into videos."
+ ],
+ "size": 135274337,
+ "sha256": "e2e9ff6214ecf552522fe7576f20f232b4cfb5fae963be90e3676cb9034724ab",
+ "parts": [
+  "evic-player-1.6.2-00.bin",
+  "evic-player-1.6.2-01.bin",
+  "evic-player-1.6.2-02.bin"
+ ]
+}
