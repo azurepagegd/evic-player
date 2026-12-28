@@ -1,13 +1,17 @@
 {
- "version": "1.7",
+ "version": "1.9.1",
  "notes": [
-  "Loop the file that is playing, or the whole queue, with the button next to Next or the R key."
+  "A new logo.",
+  "An equalizer, in the Audio menu or with the E key.",
+  "In the editor, every piece has its own line. Drag pieces anywhere, and onto the same line.",
+  "New editor tools: equalizer, noise removal, compressor, crop, colour, green screen, scopes, loudness and more.",
+  "Long edits with many cuts export again."
  ],
- "size": 135240998,
- "sha256": "e019d6864a9f4698b28e444c1673206272c8d0bee82abe899dfbe470c8ad66ec",
+ "size": 135249393,
+ "sha256": "8002f5c628c4324b779dfdff8a405b450c8b74ff9146da9581e498531a2d3900",
  "parts": [
-  "evic-player-1.7-00.bin",
-  "evic-player-1.7-01.bin",
-  "evic-player-1.7-02.bin"
+  "evic-player-1.9.1-00.bin",
+  "evic-player-1.9.1-01.bin",
+  "evic-player-1.9.1-02.bin"
  ]
 }
