@@ -1,13 +1,13 @@
 {
- "version": "1.6.2",
+ "version": "1.7",
  "notes": [
-  "Files with only sound can no longer be turned into videos."
+  "Loop the file that is playing, or the whole queue, with the button next to Next or the R key."
  ],
- "size": 135274337,
- "sha256": "e2e9ff6214ecf552522fe7576f20f232b4cfb5fae963be90e3676cb9034724ab",
+ "size": 135240998,
+ "sha256": "e019d6864a9f4698b28e444c1673206272c8d0bee82abe899dfbe470c8ad66ec",
  "parts": [
-  "evic-player-1.6.2-00.bin",
-  "evic-player-1.6.2-01.bin",
-  "evic-player-1.6.2-02.bin"
+  "evic-player-1.7-00.bin",
+  "evic-player-1.7-01.bin",
+  "evic-player-1.7-02.bin"
  ]
 }
